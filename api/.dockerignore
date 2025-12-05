@@ -1,0 +1,10 @@
+.dev
+.logs
+dist
+node_modules
+.dockerignore
+.env.example
+.env.local
+.postman.json
+Dockerfile
+README.md

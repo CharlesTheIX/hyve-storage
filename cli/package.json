@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "license": "MIT",
+  "version": "0.0.1",
+  "main": "dist/index.js",
+  "name": "hyve-storage-cli",
+  "author": "Hyve Managed Hosting",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "hyve-minio": "file:../MinIO/dist"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc",
+    "clean": "rm -rf dist node_modules yarn.lock package-lock.json .tmp",
+    "reset": "npm run clean && npm install && npm run build",
+    "start": "node ./dist/index.js"
+  }
+}

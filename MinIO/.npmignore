@@ -1,0 +1,9 @@
+src/
+*.ts
+
+.gitignore
+.npmignore
+.prettierrc.yml
+package-lock.json
+yarn.lock
+tsconfig.json
